@@ -34,7 +34,7 @@
   <rect x="48" y="104" width="904" height="14" rx="7" fill="#E3E8F2"/>
   <g clip-path="url(#bar)">
       <rect x="48.00" y="104" width="479.46" height="14" fill="#2563EB"/>
-      <rect x="527.46" y="104" width="154.11" height="14" fill="#0EA5A4"/>
+      <rect x="527.46" y="104" width="154.10" height="14" fill="#0EA5A4"/>
       <rect x="681.57" y="104" width="104.03" height="14" fill="#F59E0B"/>
       <rect x="785.60" y="104" width="31.50" height="14" fill="#E11D48"/>
       <rect x="817.11" y="104" width="28.43" height="14" fill="#7C3AED"/>
